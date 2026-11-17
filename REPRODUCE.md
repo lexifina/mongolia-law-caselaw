@@ -1,0 +1,1 @@
+Built by Lexifina's mncaselaw scripts: it lists legalinfo.mn categories 31 (Constitutional Court) and 32 (Supreme Court resolutions) in force, repealed and ceased, and reads each act (/mn/detail?lawId=<id>). build.py writes one file and one commit per decision in date order and leaves out protected cases.
